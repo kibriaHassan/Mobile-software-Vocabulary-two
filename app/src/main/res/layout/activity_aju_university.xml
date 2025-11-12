@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".A_JU_university"
+
+    android:background="#d5e29f"
+
+    >
+
+
+
+
+    <LinearLayout
+        android:id="@+id/button1"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#a9afe5"
+        android:layout_margin="5dp"
+        >
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:background="@drawable/circle_two_colored"
+            android:text="জাহাঙ্গীরনগর বিশ্ববিদ্যালয়"
+            android:textSize="30dp"
+
+
+
+            />
+    </LinearLayout>
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button1"
+
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:background="#b2dda7"
+            android:orientation="vertical"
+            >
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number1"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="👉H👉2023-2029"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number2"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="👉A👉Joykoli"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Simple1"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number3"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="👉C👉Joykoli"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Simple2"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number4"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="👉F👉Joykoli"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Keyword"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</RelativeLayout>

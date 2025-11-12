@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".H_mathematics">
+
+
+
+    <LinearLayout
+        android:id="@+id/button1"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#a9afe5"
+        android:layout_margin="5dp"
+        >
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:background="@drawable/circle_two_colored"
+            android:text="উচ্চতর গণিত"
+            android:textSize="30dp"
+
+
+
+            />
+    </LinearLayout>
+
+
+    <View
+        android:id="@+id/View1"
+        android:layout_below="@id/button1"
+        android:layout_width="2dp"
+        android:layout_height="match_parent"
+        android:background="@color/black"
+        android:layout_marginTop="0dp"
+        android:layout_marginBottom="0dp"
+        android:layout_toEndOf="@+id/button2"
+        />
+
+
+
+    <LinearLayout
+
+        android:layout_width="196dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button1"
+        android:orientation="vertical"
+        android:id="@+id/button2"
+        android:layout_margin="5dp"
+        >
+
+
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="@drawable/bottom_curved"
+            android:text="উচ্চতর গণিত -১ম"
+            android:textSize="23dp"
+
+            />
+
+
+        <ScrollView
+            android:layout_width="196dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/button2"
+            >
+            <LinearLayout
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+
+                android:orientation="vertical"
+                >
+
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Matrix"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-১ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Vectors"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-২য়"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple1"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Straight"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৩য়"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple2"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Circles"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৪র্থ"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Keyword"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Permutations"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৫ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Rule"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Trigono_ratios"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৬ষ্ঠ"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Trigono_angles"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৭ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple1"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Functions"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৮ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple2"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Differentiation"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৯ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Keyword"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Integration"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-১০ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Rule"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+
+
+            </LinearLayout>
+
+
+
+
+
+        </ScrollView>
+
+
+
+    </LinearLayout>
+
+
+    //================================================
+
+
+
+
+    <LinearLayout
+
+        android:layout_width="196dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button1"
+        android:orientation="vertical"
+        android:id="@+id/button3"
+        android:layout_margin="5dp"
+        android:layout_toEndOf="@+id/View1"
+        >
+
+
+
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:background="@drawable/bottom_curved"
+            android:text="উচ্চতর গণিত -২য়"
+            android:textSize="23dp"
+
+            />
+
+
+        <ScrollView
+            android:layout_width="196dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/button2"
+            >
+            <LinearLayout
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+
+                android:orientation="vertical"
+                >
+
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Real_numbers"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-১ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Linear_programming"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-২য়"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple1"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Complex_numbers"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৩য়"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple2"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Polynomials"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৪র্থ"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Keyword"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Binomial"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৫ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Rule"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Conics"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৬ষ্ঠ"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Trigono_functions"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৭ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple1"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Statics"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৮ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple2"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Motion"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-৯ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Keyword"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Probability"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="অধ্যায়-১০ম"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Rule"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+
+
+            </LinearLayout>
+
+
+
+
+
+        </ScrollView>
+
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+</RelativeLayout>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".English"
+    android:orientation="vertical"
+    android:background="#afc8a1"
+    >
+    <TextView
+        android:id="@+id/marquee1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Welcome to the new page."
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:singleLine="true"
+        android:padding="10dp"
+        android:ellipsize="marquee"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:textColor="@color/black"
+        android:background="@drawable/two_color"
+        />
+       <RelativeLayout
+           android:layout_width="match_parent"
+           android:layout_height="match_parent"
+           android:layout_below="@+id/marquee1"
+      >
+           <LinearLayout
+               android:layout_width="match_parent"
+               android:layout_height="match_parent"
+                android:orientation="vertical"
+               >
+               <LinearLayout
+                   android:layout_width="match_parent"
+                   android:layout_height="300dp"
+               >
+                   <com.airbnb.lottie.LottieAnimationView
+                       android:id="@+id/animationView"
+                       android:layout_width="match_parent"
+                       android:layout_height="match_parent"
+                       app:lottie_url="https://assets7.lottiefiles.com/packages/lf20_kuqo5gvy.json"
+                       app:lottie_autoPlay="true"
+                       app:lottie_loop="true"
+                       android:background="#e3342f"
+                       />
+               </LinearLayout>
+               <Button
+                   android:id="@+id/Grammar"
+                   android:layout_width="match_parent"
+                   android:layout_height="80dp"
+                   android:textStyle="bold"
+                   android:text="Grammar"
+                   android:background="@drawable/three_color_curved"
+                   android:layout_margin="10dp"
+                   android:textAllCaps="false"
+               />
+               <Button
+                   android:id="@+id/Speaking"
+                   android:layout_width="match_parent"
+                   android:layout_height="80dp"
+                   android:textStyle="bold"
+                   android:text="Speaking Formula"
+                   android:background="@drawable/three_color_curved"
+                   android:layout_margin="10dp"
+                   android:textAllCaps="false"
+                   />
+               <Button
+                   android:id="@+id/translation"
+                   android:layout_width="match_parent"
+                   android:layout_height="80dp"
+                   android:textStyle="bold"
+                   android:text="Translation"
+                   android:background="@drawable/three_color_curved"
+                   android:layout_margin="10dp"
+                   android:textAllCaps="false"
+                   />
+
+
+
+
+               <!-- ******************banner_Ads*********************** -->
+               <com.startapp.sdk.ads.banner.Banner
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content"
+                   android:layout_gravity="bottom"
+                   android:layout_marginTop="15dp"
+                   >
+               </com.startapp.sdk.ads.banner.Banner>
+               <!-- ******************banner_Ads*********************** -->
+
+
+
+
+
+           </LinearLayout>
+
+
+       </RelativeLayout>
+
+
+
+
+</LinearLayout>

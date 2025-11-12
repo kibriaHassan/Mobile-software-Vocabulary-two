@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Simple2"
+    android:layout_margin="5dp"
+
+    >
+
+
+    <LinearLayout
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        >
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:background="@drawable/circle_two_colored"
+            android:text="Simple-2"
+            android:textSize="30dp"
+            android:textAllCaps="false"
+            />
+    </LinearLayout>
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_below="@+id/button"
+        android:background="#d4928c"
+        >
+
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/class31"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Class-1"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:layout_marginTop="5dp"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/class32"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Class-2"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:layout_marginTop="5dp"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/class33"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Class-3"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:layout_marginTop="5dp"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/class34"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Class-4"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:layout_marginTop="5dp"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/class35"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Class-5"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:layout_marginTop="5dp"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+    </LinearLayout>
+</RelativeLayout>

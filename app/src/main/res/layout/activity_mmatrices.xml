@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".M_Matrices">
+
+    <LinearLayout
+        android:id="@+id/button1"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#a9afe5"
+        android:layout_margin="5dp"
+        >
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:background="@drawable/three_color_curved"
+            android:text="ম্যাট্রিক্স ও নির্ণায়ক"
+            android:textSize="30dp"
+
+            />
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button1"
+        >
+       <RelativeLayout
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           >
+           <RelativeLayout
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:background="#813618"
+               android:id="@+id/Textview"
+           >
+           <TextView
+
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:text="এস এউ আহাম্মাদ/এস এউ জব্বার
+"
+               android:gravity="center"
+               android:textSize="20dp"
+               android:textColor="@color/white"
+           />
+           </RelativeLayout>
+
+           <soup.neumorphism.NeumorphButton
+               android:layout_below="@id/Textview"
+               android:id="@+id/Math11"
+               android:layout_width="200dp"
+               android:layout_height="120dp"
+               style="@style/Widget.Neumorph.Button"
+               android:text="1.1"
+               app:neumorph_shapeType="basin"
+               android:textColor="@color/black"
+               android:gravity="center"
+               app:neumorph_backgroundColor="#a9cba9"
+               android:textSize="25dp"
+
+               >
+           </soup.neumorphism.NeumorphButton>
+           <soup.neumorphism.NeumorphButton
+               android:layout_toEndOf="@id/Math11"
+               android:layout_below="@id/Textview"
+               android:id="@+id/Math12"
+               android:layout_width="200dp"
+               android:layout_height="120dp"
+               style="@style/Widget.Neumorph.Button"
+               android:text="1.2"
+               app:neumorph_shapeType="basin"
+               android:textColor="@color/black"
+               android:gravity="center"
+               app:neumorph_backgroundColor="#a9cba9"
+               android:textSize="25dp"
+               >
+           </soup.neumorphism.NeumorphButton>
+
+           <View
+               android:id="@+id/View1"
+               android:layout_below="@id/Math11"
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/black"
+               android:layout_marginTop="0dp"
+               android:layout_marginBottom="0dp"
+
+
+           />
+
+
+      //======================================================
+
+           <RelativeLayout
+               android:layout_marginTop="10dp"
+               android:layout_below="@id/View1"
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:background="#813618"
+               android:id="@+id/Textview1"
+               >
+               <TextView
+
+                   android:layout_width="match_parent"
+                   android:layout_height="60dp"
+                   android:text="অসীম কুমার সাহা( অক্ষর পত্র)"
+                   android:gravity="center"
+                   android:textSize="20dp"
+                   android:textColor="@color/white"
+                   />
+           </RelativeLayout>
+
+           <soup.neumorphism.NeumorphButton
+
+               android:layout_below="@id/Textview1"
+               android:id="@+id/Math112"
+               android:layout_width="200dp"
+               android:layout_height="120dp"
+               style="@style/Widget.Neumorph.Button"
+               android:text="1.1"
+               app:neumorph_shapeType="basin"
+               android:textColor="@color/black"
+               android:gravity="center"
+               app:neumorph_backgroundColor="#a9cba9"
+               android:textSize="25dp"
+
+               >
+           </soup.neumorphism.NeumorphButton>
+           <soup.neumorphism.NeumorphButton
+               android:layout_toEndOf="@id/Math112"
+               android:layout_below="@id/Textview1"
+               android:id="@+id/Math122"
+               android:layout_width="200dp"
+               android:layout_height="120dp"
+               style="@style/Widget.Neumorph.Button"
+               android:text="1.2"
+               app:neumorph_shapeType="basin"
+               android:textColor="@color/black"
+               android:gravity="center"
+               app:neumorph_backgroundColor="#a9cba9"
+               android:textSize="25dp"
+               >
+           </soup.neumorphism.NeumorphButton>
+
+           <View
+               android:id="@+id/View12"
+               android:layout_below="@id/Math112"
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/black"
+               android:layout_marginTop="0dp"
+               android:layout_marginBottom="0dp"
+
+
+               />
+
+
+
+
+        //============================================
+
+
+           <RelativeLayout
+               android:layout_marginTop="10dp"
+               android:layout_below="@id/View12"
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:background="#813618"
+               android:id="@+id/Textview2"
+               >
+               <TextView
+
+                   android:layout_width="match_parent"
+                   android:layout_height="60dp"
+                   android:text="মোঃ রফিকুল ইসলাম (রূপন্তী প্রকাশনী)"
+                   android:gravity="center"
+                   android:textSize="20dp"
+                   android:textColor="@color/white"
+                   />
+           </RelativeLayout>
+
+           <soup.neumorphism.NeumorphButton
+
+               android:layout_below="@id/Textview2"
+               android:id="@+id/Math113"
+               android:layout_width="200dp"
+               android:layout_height="120dp"
+               style="@style/Widget.Neumorph.Button"
+               android:text="1.1"
+               app:neumorph_shapeType="basin"
+               android:textColor="@color/black"
+               android:gravity="center"
+               app:neumorph_backgroundColor="#a9cba9"
+               android:textSize="25dp"
+
+               >
+           </soup.neumorphism.NeumorphButton>
+           <soup.neumorphism.NeumorphButton
+               android:layout_toEndOf="@id/Math113"
+               android:layout_below="@id/Textview2"
+               android:id="@+id/Math123"
+               android:layout_width="200dp"
+               android:layout_height="120dp"
+               style="@style/Widget.Neumorph.Button"
+               android:text="1.2"
+               app:neumorph_shapeType="basin"
+               android:textColor="@color/black"
+               android:gravity="center"
+               app:neumorph_backgroundColor="#a9cba9"
+               android:textSize="25dp"
+               >
+           </soup.neumorphism.NeumorphButton>
+
+           <View
+               android:id="@+id/View13"
+               android:layout_below="@id/Math113"
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/black"
+               android:layout_marginTop="0dp"
+               android:layout_marginBottom="0dp"
+
+
+               />
+
+         //===========================================
+
+
+           <RelativeLayout
+               android:layout_marginTop="10dp"
+               android:layout_below="@id/View13"
+               android:layout_width="match_parent"
+               android:layout_height="60dp"
+               android:background="#813618"
+               android:id="@+id/Textview3"
+               >
+               <TextView
+
+                   android:layout_width="match_parent"
+                   android:layout_height="60dp"
+                   android:text="মোঃ কেতাব উদ্দীন"
+                   android:gravity="center"
+                   android:textSize="20dp"
+                   android:textColor="@color/white"
+                   />
+           </RelativeLayout>
+
+           <soup.neumorphism.NeumorphButton
+
+               android:layout_below="@id/Textview3"
+               android:id="@+id/Math114"
+               android:layout_width="200dp"
+               android:layout_height="120dp"
+               style="@style/Widget.Neumorph.Button"
+               android:text="1.1"
+               app:neumorph_shapeType="basin"
+               android:textColor="@color/black"
+               android:gravity="center"
+               app:neumorph_backgroundColor="#a9cba9"
+               android:textSize="25dp"
+
+               >
+           </soup.neumorphism.NeumorphButton>
+           <soup.neumorphism.NeumorphButton
+               android:layout_toEndOf="@id/Math114"
+               android:layout_below="@id/Textview3"
+               android:id="@+id/Math124"
+               android:layout_width="200dp"
+               android:layout_height="120dp"
+               style="@style/Widget.Neumorph.Button"
+               android:text="1.2"
+               app:neumorph_shapeType="basin"
+               android:textColor="@color/black"
+               android:gravity="center"
+               app:neumorph_backgroundColor="#a9cba9"
+               android:textSize="25dp"
+               >
+           </soup.neumorphism.NeumorphButton>
+
+           <View
+               android:id="@+id/View1.4"
+               android:layout_below="@id/Math114"
+               android:layout_width="match_parent"
+               android:layout_height="2dp"
+               android:background="@color/black"
+               android:layout_marginTop="0dp"
+               android:layout_marginBottom="0dp"
+
+
+               />
+
+
+       </RelativeLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

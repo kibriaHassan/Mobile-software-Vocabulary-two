@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".A_ENG_university"
+    android:background="#d5e29f"
+    >
+    <LinearLayout
+        android:id="@+id/button1"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="#a9afe5"
+        android:layout_margin="5dp"
+        >
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:background="@drawable/circle_two_colored"
+            android:text="ইন্জিনিয়ারিং"
+            android:textSize="30dp"
+
+
+
+            />
+    </LinearLayout>
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button1"
+
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:background="#b2dda7"
+            android:orientation="vertical"
+            >
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number1"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="কনসেপ্ট বুক =রসায়ন -১ম"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number2"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="কনসেপ্ট বুক=রসায়ন -২য়"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Simple1"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number3"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="কনসেপ্ট বুক=উচ্চতর গণিত -১ম"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Simple2"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number4"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="কনসেপ্ট বুক=উচ্চতর গণিত -২য়"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Keyword"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number5"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="কনসেপ্ট বুক=পদার্থ -১ম"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Rule"
+                android:textAllCaps="false"
+
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Number6"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="কনসেপ্ট বুক=পদার্থ -২য়"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Simple2"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+            //==========================================
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/BUTEX"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="BUTEX"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Simple2"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/CUET"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="CUET"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Simple2"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/KUET"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="KUET"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Simple2"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/RUET"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="RUET"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#acacac"
+                android:textSize="25dp"
+                android:layout_below="@+id/Simple2"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</RelativeLayout>

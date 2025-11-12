@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Hsc"
+    android:layout_margin="5dp"
+
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+
+        >
+
+        <soup.neumorphism.NeumorphButton
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="HSC-Solution"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginTop="77dp"
+        android:background="#bbd46a"
+
+
+        >
+
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/Physics"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Physics"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/Chemistery"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Chemistery"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:layout_below="@+id/Simple1"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/Mathematics"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Mathematics"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:layout_below="@+id/Simple2"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/ICT"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="ICT"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:layout_below="@+id/Keyword"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/Biology"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Biology"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+            android:layout_below="@+id/Rule"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+
+        <!-- ******************banner_Ads*********************** -->
+        <com.startapp.sdk.ads.banner.Banner
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_marginTop="15dp"
+            >
+        </com.startapp.sdk.ads.banner.Banner>
+        <!-- ******************banner_Ads*********************** -->
+
+
+    </LinearLayout>
+
+
+
+
+</RelativeLayout>

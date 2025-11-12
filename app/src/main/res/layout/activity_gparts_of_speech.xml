@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".G_Parts_of_speech">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+
+        >
+
+        <soup.neumorphism.NeumorphButton
+            android:id="@+id/Parts"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="Parts of Speech"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a6ab66"
+            android:textSize="25dp"
+            android:textAllCaps="false"
+            >
+        </soup.neumorphism.NeumorphButton>
+
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="10dp"
+
+            >
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+
+                >
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Noun"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="1.Noun(বিশেষ্য)"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#acacac"
+                    android:textSize="25dp"
+                    android:textAllCaps="false"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Pronoun"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="2.Pronoun(সর্বনাম)"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#acacac"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple1"
+                    android:textAllCaps="false"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Adjective"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="3.Adjective(বিশেষণ)"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#acacac"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple2"
+                    android:textAllCaps="false"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Verb"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="4.Verb (ক্রিয়া)"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#acacac"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Keyword"
+                    android:textAllCaps="false"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Adverb"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="5.Adverb(ভাব বিশেষণ)"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#acacac"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Rule"
+                    android:textAllCaps="false"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Preposition"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="6.Preposition(পদান্বয়ী অব্যয়)"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#acacac"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple2"
+                    android:textAllCaps="false"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Conjunction"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="7.Conjunction(সমুচ্চয়ী অব্যয়)"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#acacac"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Keyword"
+                    android:textAllCaps="false"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Interjection"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="8.Interjection(আবেগসূচক অব্যয়)"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#acacac"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Rule"
+                    android:textAllCaps="false"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+</RelativeLayout>

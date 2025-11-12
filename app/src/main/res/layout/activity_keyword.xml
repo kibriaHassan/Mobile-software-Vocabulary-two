@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Keyword">
+
+
+
+
+    <LinearLayout
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        >
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="95dp"
+            android:background="@drawable/circle_two_colored"
+            android:text="Keyword"
+            android:textSize="30dp"
+            android:textAllCaps="false"
+            />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button"
+        >
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            >
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word1"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-A"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word2"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-B"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_toEndOf="@+id/Word1"
+                android:textAllCaps="false"
+                >
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word3"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-C"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word1"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word4"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-D"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word1"
+                android:layout_toEndOf="@+id/Word3"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word5"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-E"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word3"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word6"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-F"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word3"
+                android:layout_toEndOf="@+id/Word5"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word7"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-G"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word5"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word8"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-H"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word5"
+                android:layout_toEndOf="@+id/Word7"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word9"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-I"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word7"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word10"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-J"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word7"
+                android:layout_toEndOf="@+id/Word9"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word11"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-K"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word9"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word12"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-L"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word9"
+                android:layout_toEndOf="@+id/Word11"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word13"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-M"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word11"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word14"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-N"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word11"
+                android:layout_toEndOf="@+id/Word13"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word15"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-O"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word13"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word16"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-P"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word13"
+                android:layout_toEndOf="@+id/Word15"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word17"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-Q"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word15"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word18"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-R"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word15"
+                android:layout_toEndOf="@+id/Word17"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word19"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-S"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word17"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word20"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-T"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word17"
+                android:layout_toEndOf="@+id/Word19"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word21"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-U"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word19"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word22"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-V"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word19"
+                android:layout_toEndOf="@+id/Word21"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word23"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-W"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word21"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+            <soup.neumorphism.NeumorphButton
+                android:id="@+id/Word24"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                style="@style/Widget.Neumorph.Button"
+                android:text="Word-Y"
+                app:neumorph_shapeType="basin"
+                android:textColor="@color/black"
+                android:gravity="center"
+                app:neumorph_backgroundColor="#a9cba9"
+                android:textSize="25dp"
+                android:layout_below="@+id/Word21"
+                android:layout_toEndOf="@+id/Word23"
+                android:textAllCaps="false"
+                >
+
+            </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </RelativeLayout>
+    </ScrollView>
+
+
+
+
+
+
+
+
+
+
+
+</RelativeLayout>

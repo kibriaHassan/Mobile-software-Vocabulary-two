@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.newapp">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- state.io -->
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NewApp"
+        tools:targetApi="31">
+        <activity
+            android:name=".A_ENG_university"
+            android:exported="false" />
+        <activity
+            android:name=".Online_ctivity"
+            android:exported="false" />
+        <activity
+            android:name=".Start_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".G_P_Interjection"
+            android:exported="false" />
+        <activity
+            android:name=".G_P_Conjunction"
+            android:exported="false" />
+        <activity
+            android:name=".G_P_Preposition"
+            android:exported="false" />
+        <activity
+            android:name=".G_P_Adverb"
+            android:exported="false" />
+        <activity
+            android:name=".G_P_Verb"
+            android:exported="false" />
+        <activity
+            android:name=".G_P_Adjective"
+            android:exported="false" />
+        <activity
+            android:name=".G_P_Pronoun"
+            android:exported="false" />
+        <activity
+            android:name=".G_P_Noun"
+            android:exported="false" />
+        <activity
+            android:name=".G_Parts"
+            android:exported="false" />
+        <activity
+            android:name=".G_Exclamatory"
+            android:exported="false" />
+        <activity
+            android:name=".G_Optative"
+            android:exported="false" />
+        <activity
+            android:name=".G_Imperative"
+            android:exported="false" />
+        <activity
+            android:name=".G_Interrogative"
+            android:exported="false" />
+        <activity
+            android:name=".G_Assertive"
+            android:exported="false" />
+        <activity
+            android:name=".G_SSentence"
+            android:exported="false" />
+        <activity
+            android:name=".G_Proverd"
+            android:exported="false" />
+        <activity
+            android:name=".G_Special_Words"
+            android:exported="false" />
+        <activity
+            android:name=".G_Sentence_Connector"
+            android:exported="false" />
+        <activity
+            android:name=".G_Punctuation"
+            android:exported="false" />
+        <activity
+            android:name=".G_Pronoun_Reference"
+            android:exported="false" />
+        <activity
+            android:name=".G_Degree"
+            android:exported="false" />
+        <activity
+            android:name=".G_Narration"
+            android:exported="false" />
+        <activity
+            android:name=".G_Completing_sentence"
+            android:exported="false" />
+        <activity
+            android:name=".G_Transformation_of_sentence"
+            android:exported="false" />
+        <activity
+            android:name=".G_Voice_Change"
+            android:exported="false" />
+        <activity
+            android:name=".G_Right_form_of_verbs"
+            android:exported="false" />
+        <activity
+            android:name=".G_Preposition"
+            android:exported="false" />
+        <activity
+            android:name=".G_Tense"
+            android:exported="false" />
+        <activity
+            android:name=".G_Articles"
+            android:exported="false" />
+        <activity
+            android:name=".G_Parts_of_speech"
+            android:exported="false" />
+        <activity
+            android:name=".G_Sentence"
+            android:exported="false" />
+        <activity
+            android:name=".G_Alphabet"
+            android:exported="false" />
+        <activity
+            android:name=".A_MD_university"
+            android:exported="false" />
+        <activity
+            android:name=".A_BUET_university"
+            android:exported="false" />
+        <activity
+            android:name=".A_JU_university"
+            android:exported="false" />
+        <activity
+            android:name=".A_GST_university"
+            android:exported="false" />
+        <activity
+            android:name=".A_RU_university"
+            android:exported="false" />
+        <activity
+            android:name=".A_CU_university"
+            android:exported="false" />
+        <activity
+            android:name=".A_DU_university"
+            android:exported="false" />
+        <activity
+            android:name=".P_Semiconductor"
+            android:exported="false" />
+        <activity
+            android:name=".P_Atomic_model"
+            android:exported="false" />
+        <activity
+            android:name=".P_Indroduction"
+            android:exported="false" />
+        <activity
+            android:name=".P_Physical_optics"
+            android:exported="false" />
+        <activity
+            android:name=".P_Geometric_optics"
+            android:exported="false" />
+        <activity
+            android:name=".P_Electromagnetic"
+            android:exported="false" />
+        <activity
+            android:name=".P_Magnetic_effect"
+            android:exported="false" />
+        <activity
+            android:name=".p_Current_electicity"
+            android:exported="false" />
+        <activity
+            android:name=".P_Static_electricity"
+            android:exported="false" />
+        <activity
+            android:name=".P_Themodynamics"
+            android:exported="false" />
+        <activity
+            android:name=".P_Ideal_Gas"
+            android:exported="false" />
+        <activity
+            android:name=".P_Wave"
+            android:exported="false" />
+        <activity
+            android:name=".P_Periodic"
+            android:exported="false" />
+        <activity
+            android:name=".P_Structural"
+            android:exported="false" />
+        <activity
+            android:name=".P_Gravity"
+            android:exported="false" />
+        <activity
+            android:name=".P_Power"
+            android:exported="false" />
+        <activity
+            android:name=".P_Newtonian"
+            android:exported="false" />
+        <activity
+            android:name=".P_Dynamics"
+            android:exported="false" />
+        <activity
+            android:name=".P_Vector"
+            android:exported="false" />
+        <activity
+            android:name=".P_Measurement"
+            android:exported="false" />
+        <activity
+            android:name=".M_Probability"
+            android:exported="false" />
+        <activity
+            android:name=".M_Motion"
+            android:exported="false" />
+        <activity
+            android:name=".M_Statics"
+            android:exported="false" />
+        <activity
+            android:name=".M_Trigono_functions"
+            android:exported="false" />
+        <activity
+            android:name=".M_Conics"
+            android:exported="false" />
+        <activity
+            android:name=".M_Binomial"
+            android:exported="false" />
+        <activity
+            android:name=".M_Polynomials"
+            android:exported="false" />
+        <activity
+            android:name=".M_Complex"
+            android:exported="false" />
+        <activity
+            android:name=".M_Linear"
+            android:exported="false" />
+        <activity
+            android:name=".M_Real_numbers"
+            android:exported="false" />
+        <activity
+            android:name=".M_Integration"
+            android:exported="false" />
+        <activity
+            android:name=".M_Differentiation"
+            android:exported="false" />
+        <activity
+            android:name=".M_Functions"
+            android:exported="false" />
+        <activity
+            android:name=".M_Trigonometric_angles"
+            android:exported="false" />
+        <activity
+            android:name=".M_Trigonometric_ratios"
+            android:exported="false" />
+        <activity
+            android:name=".M_Parmutations"
+            android:exported="false" />
+        <activity
+            android:name=".M_Circles"
+            android:exported="false" />
+        <activity
+            android:name=".M_Straight"
+            android:exported="false" />
+        <activity
+            android:name=".M_Vectors"
+            android:exported="false" />
+        <activity
+            android:name=".M_Matrices"
+            android:exported="false" />
+        <activity
+            android:name=".Pdf"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".H_biology"
+            android:exported="false" />
+        <activity
+            android:name=".H_ICT"
+            android:exported="false" />
+        <activity
+            android:name=".H_mathematics"
+            android:exported="false" />
+        <activity
+            android:name=".H_chemistery"
+            android:exported="false" />
+        <activity
+            android:name=".H_physics"
+            android:exported="false" />
+        <activity
+            android:name=".Presentational"
+            android:exported="false" />
+        <activity
+            android:name=".Meeting"
+            android:exported="false" />
+        <activity
+            android:name=".Love"
+            android:exported="false" />
+        <activity
+            android:name=".Manual"
+            android:exported="false" />
+        <activity
+            android:name=".Hotel"
+            android:exported="false" />
+        <activity
+            android:name=".Common"
+            android:exported="false" />
+        <activity
+            android:name=".Instructional"
+            android:exported="false" />
+        <activity
+            android:name=".Self"
+            android:exported="false" />
+        <activity
+            android:name=".Start"
+            android:exported="false" />
+        <activity
+            android:name=".WordY"
+            android:exported="false" />
+        <activity
+            android:name=".WordW"
+            android:exported="false" />
+        <activity
+            android:name=".WordV"
+            android:exported="false" />
+        <activity
+            android:name=".WordU"
+            android:exported="false" />
+        <activity
+            android:name=".WordT"
+            android:exported="false" />
+        <activity
+            android:name=".WordS"
+            android:exported="false" />
+        <activity
+            android:name=".WordR"
+            android:exported="false" />
+        <activity
+            android:name=".WordQ"
+            android:exported="false" />
+        <activity
+            android:name=".WordP"
+            android:exported="false" />
+        <activity
+            android:name=".WordO"
+            android:exported="false" />
+        <activity
+            android:name=".WordN"
+            android:exported="false" />
+        <activity
+            android:name=".WordM"
+            android:exported="false" />
+        <activity
+            android:name=".WordL"
+            android:exported="false" />
+        <activity
+            android:name=".WordK"
+            android:exported="false" />
+        <activity
+            android:name=".WordJ"
+            android:exported="false" />
+        <activity
+            android:name=".WordI"
+            android:exported="false" />
+        <activity
+            android:name=".WordH"
+            android:exported="false" />
+        <activity
+            android:name=".WordG"
+            android:exported="false" />
+        <activity
+            android:name=".WordF"
+            android:exported="false" />
+        <activity
+            android:name=".WordE"
+            android:exported="false" />
+        <activity
+            android:name=".WordD"
+            android:exported="false" />
+        <activity
+            android:name=".WordC"
+            android:exported="false" />
+        <activity
+            android:name=".WordB"
+            android:exported="false" />
+        <activity
+            android:name=".WordA"
+            android:exported="false" />
+        <activity
+            android:name=".Class35"
+            android:exported="false" />
+        <activity
+            android:name=".Class34"
+            android:exported="false" />
+        <activity
+            android:name=".Class33"
+            android:exported="false" />
+        <activity
+            android:name=".Class32"
+            android:exported="false" />
+        <activity
+            android:name=".Class31"
+            android:exported="false" />
+        <activity
+            android:name=".Class30"
+            android:exported="false" />
+        <activity
+            android:name=".Class29"
+            android:exported="false" />
+        <activity
+            android:name=".Class28"
+            android:exported="false" />
+        <activity
+            android:name=".Class27"
+            android:exported="false" />
+        <activity
+            android:name=".Class26"
+            android:exported="false" />
+        <activity
+            android:name=".Class25"
+            android:exported="false" />
+        <activity
+            android:name=".Class24"
+            android:exported="false" />
+        <activity
+            android:name=".Class23"
+            android:exported="false" />
+        <activity
+            android:name=".Class22"
+            android:exported="false" />
+        <activity
+            android:name=".Class21"
+            android:exported="false" />
+        <activity
+            android:name=".Class20"
+            android:exported="false" />
+        <activity
+            android:name=".Class19"
+            android:exported="false" />
+        <activity
+            android:name=".Class18"
+            android:exported="false" />
+        <activity
+            android:name=".Class17"
+            android:exported="false" />
+        <activity
+            android:name=".Class16"
+            android:exported="false" />
+        <activity
+            android:name=".Class15"
+            android:exported="false" />
+        <activity
+            android:name=".Class14"
+            android:exported="false" />
+        <activity
+            android:name=".Class13"
+            android:exported="false" />
+        <activity
+            android:name=".Class12"
+            android:exported="false" />
+        <activity
+            android:name=".Class11"
+            android:exported="false" />
+        <activity
+            android:name=".Class10"
+            android:exported="false" />
+        <activity
+            android:name=".Class9"
+            android:exported="false" />
+        <activity
+            android:name=".Class8"
+            android:exported="false" />
+        <activity
+            android:name=".Class7"
+            android:exported="false" />
+        <activity
+            android:name=".Class6"
+            android:exported="false" />
+        <activity
+            android:name=".Class5"
+            android:exported="false" />
+        <activity
+            android:name=".Class4"
+            android:exported="false" />
+        <activity
+            android:name=".Class3"
+            android:exported="false" />
+        <activity
+            android:name=".Class2"
+            android:exported="false" />
+        <activity
+            android:name=".Class1"
+            android:exported="false" />
+        <activity
+            android:name=".Identity"
+            android:exported="false" />
+        <activity
+            android:name=".Keyword"
+            android:exported="false" />
+        <activity
+            android:name=".Rule"
+            android:exported="false" />
+        <activity
+            android:name=".Simple2"
+            android:exported="false" />
+        <activity
+            android:name=".Simple1"
+            android:exported="false" />
+        <activity
+            android:name=".Translation"
+            android:exported="false" />
+        <activity
+            android:name=".Speaking"
+            android:exported="false" />
+        <activity
+            android:name=".Grammar"
+            android:exported="false" />
+        <activity
+            android:name=".Medical"
+            android:exported="false" />
+        <activity
+            android:name=".Admission"
+            android:exported="false" />
+        <activity
+            android:name=".Soueces"
+            android:exported="false" />
+        <activity
+            android:name=".English"
+            android:exported="false" />
+        <activity
+            android:name=".Ssc"
+            android:exported="false" />
+        <activity
+            android:name=".Hsc"
+            android:exported="false" />
+        <activity
+            android:name=".Splash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="com.startapp.sdk.APPLICATION_ID"
+            android:value="startapp_app_id" />
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713" />
+
+    </application>
+
+</manifest>

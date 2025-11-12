@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Admission"
+    android:background="#E4EBF5"
+    >
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+
+        >
+
+        <soup.neumorphism.NeumorphButton
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            style="@style/Widget.Neumorph.Button"
+            android:text="বিশ্ববিদ্যালয়ের প্রশ্ন"
+            app:neumorph_shapeType="basin"
+            android:textColor="@color/black"
+            android:gravity="center"
+            app:neumorph_backgroundColor="#a9cba9"
+            android:textSize="25dp"
+
+            >
+        </soup.neumorphism.NeumorphButton>
+
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="10dp"
+
+            >
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+
+                >
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/DU"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="ঢাকা বিশ্ববিদ্যালয়"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/JU"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="জাহাঙ্গীরনগর বিশ্ববিদ্যালয়"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Keyword"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/BUET"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="বুয়েট"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Simple2"
+
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+                <soup.neumorphism.NeumorphButton
+                    android:id="@+id/Eng"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    style="@style/Widget.Neumorph.Button"
+                    android:text="ইন্জিনিয়ারিং"
+                    app:neumorph_shapeType="basin"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    app:neumorph_backgroundColor="#a9cba9"
+                    android:textSize="25dp"
+                    android:layout_below="@+id/Keyword"
+                    >
+                </soup.neumorphism.NeumorphButton>
+
+
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+
+
+
+
+
+</RelativeLayout>
